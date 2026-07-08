@@ -92,7 +92,7 @@ body{font-family:'Pretendard',sans-serif;background:var(--navy);color:#fff;overf
 .hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.28);border-radius:20px;padding:6px 18px;margin-bottom:28px;font-size:11px;font-weight:600;color:var(--gold2);letter-spacing:.1em;animation:fu .8s ease both;}
 .htdot{width:5px;height:5px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite;}
 @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
-.hero-ko{font-family:'Pretendard',sans-serif;font-size:clamp(40px,7vw,80px);color:#fff;font-weight:700;line-height:1.12;margin-bottom:6px;animation:fu .8s .1s ease both;}
+.hero-ko{font-family:'Pretendard',sans-serif;font-size:clamp(28px,5.4vw,56px);color:#fff;font-weight:700;line-height:1.2;margin-bottom:6px;animation:fu .8s .1s ease both;}
 .hero-ko em{color:var(--gold2);font-style:normal;}
 .hero-divider{width:44px;height:2px;background:var(--gold);margin:20px auto;border-radius:2px;animation:fu .8s .18s ease both;}
 .hero-desc{font-size:clamp(14px,1.8vw,16px);color:rgba(255,255,255,.55);line-height:1.9;margin-bottom:38px;animation:fu .8s .24s ease both;}
@@ -169,7 +169,7 @@ body{font-family:'Pretendard',sans-serif;background:var(--navy);color:#fff;overf
 .ptab.on{color:#fff;border-bottom-color:var(--gold);}
 .ppanel{display:none;}
 .ppanel.on{display:block;}
-.prog3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px;}
+.prog3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:20px;}
 .pcard{background:rgba(255,255,255,.05);border-radius:var(--r);border:1px solid rgba(255,255,255,.1);overflow:hidden;cursor:pointer;transition:all .2s;}
 .pcard:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.3);}
 .pcard-top{padding:22px 20px 16px;background:linear-gradient(135deg,var(--navy),var(--navy2));position:relative;}
@@ -529,9 +529,11 @@ input[type=file].hidden{display:none;}
     </div>
     <div class="ni"><a href="#programs" onclick="switchTab('basic')">기본 프로그램 <span class="ni-arr">▾</span></a>
       <div class="dropdown">
-        <a href="#programs" onclick="switchTab('basic');openModal('coaching')">상담 (Coaching)</a>
-        <a href="#programs" onclick="switchTab('basic');openModal('training')">관리 (Training)</a>
-        <a href="#programs" onclick="switchTab('basic');openModal('tutoring')">개별지도 (Tutoring)</a>
+        <a href="#programs" onclick="switchTab('basic');openModal('saengibu')">생기부 관리</a>
+        <a href="#programs" onclick="switchTab('basic');openModal('susi')">수시 컨설팅</a>
+        <a href="#programs" onclick="switchTab('basic');openModal('jeongsi')">정시 컨설팅</a>
+        <a href="#programs" onclick="switchTab('basic');openModal('interview')">면접 컨설팅</a>
+        <a href="#programs" onclick="switchTab('basic');openModal('jasogaeseo')">자기소개서 컨설팅</a>
       </div>
     </div>
     <!-- 수정3: 특별 프로그램 소메뉴 -->
@@ -578,7 +580,7 @@ input[type=file].hidden{display:none;}
     <div class="hero-tag"><div class="htdot"></div><span id="heroTag" data-key="heroTag">자기주도 학습관리 전문</span></div>
     <h1 class="hero-ko" id="heroTitle" data-key="heroTitle">에듀플렉스 <em>진학입시센터</em></h1>
     <div class="hero-divider"></div>
-    <p class="hero-desc" id="heroDesc" data-key="heroDesc">노원구 담당학교 <strong>전문 학습관리 학원</strong>으로<br>상담 · 관리 · 개별지도 3가지 프로그램을 통해<br><strong>학생 한 명 한 명의 성장</strong>을 함께 만들어갑니다.</p>
+    <p class="hero-desc" id="heroDesc" data-key="heroDesc">노원구 담당학교 <strong>전문 진학입시 컨설팅 기관</strong>으로<br>생기부 관리 · 수시 · 정시 · 면접 · 자기소개서 5가지 프로그램을 통해<br><strong>학생 한 명 한 명의 합격</strong>을 함께 만들어갑니다.</p>
     <div class="hero-btns">
       <a href="tel:02-6953-1670" class="hbtn-p">📞 상담 예약하기</a>
       <a href="#programs" class="hbtn-s">📚 프로그램 보기</a>
@@ -597,7 +599,7 @@ input[type=file].hidden{display:none;}
 <div class="intro-strip">
   <div class="intro-strip-inner">
     <div class="intro-item"><div class="intro-icon">🏆</div><div class="intro-label" id="intro1" data-key="intro1">20년 자기주도학습관리 노하우</div></div>
-    <div class="intro-item"><div class="intro-icon">📚</div><div class="intro-label" id="intro2" data-key="intro2">상담-관리-개별지도 프로그램</div></div>
+    <div class="intro-item"><div class="intro-icon">📚</div><div class="intro-label" id="intro2" data-key="intro2">생기부·수시·정시·면접·자소서 컨설팅</div></div>
     <div class="intro-item"><div class="intro-icon">🏫</div><div class="intro-label" id="intro3" data-key="intro3">노원구 담당 학교 관리</div></div>
     <div class="intro-item"><div class="intro-icon">🎯</div><div class="intro-label" id="intro4" data-key="intro4">1:1 학생 맞춤 개별 케어</div></div>
   </div>
@@ -616,7 +618,7 @@ input[type=file].hidden{display:none;}
     <div class="about-grid">
       <div>
         <p class="about-lead" id="aboutLead" data-key="aboutLead">성수고, 원묵고, 경동고, 노원고, 해성여고<br>한국삼육고, 상계고, 서라벌고, 동화고, 청원여고, 염광고<br>수락고, 상명고, 별가람고, 창문여고, 혜성여고, 동대부고<br>노원구 담당학교 <em>전문 학습관리 학원</em>입니다.</p>
-        <p class="about-body" id="aboutBody" data-key="aboutBody">에듀플렉스는 단순한 학원이 아닙니다. 상담(Coaching), 관리(Training), 개별지도(Tutoring) 세 가지 프로그램이 유기적으로 연결되어 학생 한 명 한 명의 학습 습관과 성적 향상을 함께 만들어갑니다.</p>
+        <p class="about-body" id="aboutBody" data-key="aboutBody">에듀플렉스 진학입시센터는 단순한 학원이 아닙니다. 생기부 관리, 수시 컨설팅, 정시 컨설팅, 면접 컨설팅, 자기소개서 컨설팅 다섯 가지 프로그램이 유기적으로 연결되어 학생 한 명 한 명의 합격 전략을 함께 만들어갑니다.</p>
         <div class="about-info-list">
           <div class="arow"><div class="aico">📍</div><div><div class="albl">위치</div><div class="aval" id="aboutAddr" data-key="aboutAddr">서울 노원구 한글비석로 231 위성프라자 8층<br><small style="opacity:.6;">(1층 현대옥 건물)</small></div></div></div>
           <div class="arow"><div class="aico">📞</div><div><div class="albl">전화</div><div class="aval"><a href="tel:02-6953-1670">02-6953-1670</a></div></div></div>
@@ -638,7 +640,7 @@ input[type=file].hidden{display:none;}
       <div>
         <div class="sec-lbl">PROGRAMS</div>
         <h2 class="sec-title">에듀플렉스 프로그램</h2>
-        <p class="sec-desc">상담·관리·개별지도 기본 3가지 프로그램과 시기별 특별 프로그램을 운영합니다.</p>
+        <p class="sec-desc">생기부 관리·수시·정시·면접·자기소개서 기본 5가지 프로그램과 시기별 특별 프로그램을 운영합니다.</p>
       </div>
     </div>
     <div class="prog-tabs">
@@ -649,48 +651,78 @@ input[type=file].hidden{display:none;}
     <!-- 기본 프로그램 -->
     <div class="ppanel on" id="tab-basic">
       <div class="prog3">
-        <div class="pcard" onclick="openModal('coaching')">
-          <div class="pcard-top" id="coachingCard">
-            <div class="pcard-ico">🗣</div>
-            <div class="pcard-name">상담 (Coaching)</div>
-            <div class="pcard-sub">코칭 매니저 1:1 맞춤 상담</div>
-            <div class="img-edit-overlay">
-              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('coaching-img')">🖼 이미지 변경</button>
-              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('coaching-img')">✕ 삭제</button>
-            </div>
-          </div>
-          <div class="pcard-body">
-            <p class="pcard-desc" id="coachingDesc" data-key="coachingDesc">학습법과 시간관리, 공부에 필요한 다양한 요소를 집중적으로 배우고 이해하는 1:1 상담 시간입니다.</p>
-            <div class="pcard-more">자세히 보기 →</div>
-          </div>
-        </div>
-        <div class="pcard" onclick="openModal('training')">
-          <div class="pcard-top" id="trainingCard" style="background:linear-gradient(135deg,#1a3a8c,#1a4fd6);">
+        <div class="pcard" onclick="openModal('saengibu')">
+          <div class="pcard-top" id="saengibuCard">
             <div class="pcard-ico">📋</div>
-            <div class="pcard-name">관리 (Training)</div>
-            <div class="pcard-sub">체계적인 학습 계획 & 일일 관리</div>
+            <div class="pcard-name">생기부 관리</div>
+            <div class="pcard-sub">학교생활기록부 전략 설계</div>
             <div class="img-edit-overlay">
-              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('training-img')">🖼 이미지 변경</button>
-              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('training-img')">✕ 삭제</button>
+              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('saengibu-img')">🖼 이미지 변경</button>
+              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('saengibu-img')">✕ 삭제</button>
             </div>
           </div>
           <div class="pcard-body">
-            <p class="pcard-desc" id="trainingDesc" data-key="trainingDesc">텀 스케줄러, 포트폴리오, 주간시간표 등 관리 도구를 활용해 자기주도학습 습관을 체계적으로 훈련합니다.</p>
+            <p class="pcard-desc" id="saengibuDesc" data-key="saengibuDesc">세특·탐구보고서·수행평가·독서활동까지 학생부 전 영역을 진로와 연결해 체계적으로 관리합니다.</p>
             <div class="pcard-more">자세히 보기 →</div>
           </div>
         </div>
-        <div class="pcard" onclick="openModal('tutoring')">
-          <div class="pcard-top" id="tutoringCard" style="background:linear-gradient(135deg,#0f5a44,#0e8a5f);">
-            <div class="pcard-ico">✏️</div>
-            <div class="pcard-name">개별지도 (Tutoring)</div>
-            <div class="pcard-sub">원하는 과목 1:1 맞춤 수업</div>
+        <div class="pcard" onclick="openModal('susi')">
+          <div class="pcard-top" id="susiCard" style="background:linear-gradient(135deg,#1a3a8c,#1a4fd6);">
+            <div class="pcard-ico">🎯</div>
+            <div class="pcard-name">수시 컨설팅</div>
+            <div class="pcard-sub">학생부종합·교과전형 지원전략</div>
             <div class="img-edit-overlay">
-              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('tutoring-img')">🖼 이미지 변경</button>
-              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('tutoring-img')">✕ 삭제</button>
+              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('susi-img')">🖼 이미지 변경</button>
+              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('susi-img')">✕ 삭제</button>
             </div>
           </div>
           <div class="pcard-body">
-            <p class="pcard-desc" id="tutoringDesc" data-key="tutoringDesc">튜터가 학생 개별진도와 전략에 따라 1:3 순회 지도하는 90분 수업입니다.</p>
+            <p class="pcard-desc" id="susiDesc" data-key="susiDesc">학생부, 내신, 비교과를 종합 분석해 최적의 수시 지원 대학·전형을 설계합니다.</p>
+            <div class="pcard-more">자세히 보기 →</div>
+          </div>
+        </div>
+        <div class="pcard" onclick="openModal('jeongsi')">
+          <div class="pcard-top" id="jeongsiCard" style="background:linear-gradient(135deg,#0f5a44,#0e8a5f);">
+            <div class="pcard-ico">📊</div>
+            <div class="pcard-name">정시 컨설팅</div>
+            <div class="pcard-sub">수능 성적 기반 지원전략</div>
+            <div class="img-edit-overlay">
+              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('jeongsi-img')">🖼 이미지 변경</button>
+              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('jeongsi-img')">✕ 삭제</button>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <p class="pcard-desc" id="jeongsiDesc" data-key="jeongsiDesc">수능 성적과 대학별 반영비율을 분석해 합격 가능성이 높은 지원 전략을 제시합니다.</p>
+            <div class="pcard-more">자세히 보기 →</div>
+          </div>
+        </div>
+        <div class="pcard" onclick="openModal('interview')">
+          <div class="pcard-top" id="interviewCard" style="background:linear-gradient(135deg,#7a1a6e,#c2185b);">
+            <div class="pcard-ico">🗣</div>
+            <div class="pcard-name">면접 컨설팅</div>
+            <div class="pcard-sub">생기부 기반 실전 면접 대비</div>
+            <div class="img-edit-overlay">
+              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('interview-img')">🖼 이미지 변경</button>
+              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('interview-img')">✕ 삭제</button>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <p class="pcard-desc" id="interviewDesc" data-key="interviewDesc">지원 대학·전형에 맞춘 예상 질문 도출과 실전 모의면접으로 면접 자신감을 키웁니다.</p>
+            <div class="pcard-more">자세히 보기 →</div>
+          </div>
+        </div>
+        <div class="pcard" onclick="openModal('jasogaeseo')">
+          <div class="pcard-top" id="jasogaeseoCard" style="background:linear-gradient(135deg,#8a4a0f,#c67c1e);">
+            <div class="pcard-ico">✍️</div>
+            <div class="pcard-name">자기소개서 컨설팅</div>
+            <div class="pcard-sub">생기부 연계 자소서 작성 지도</div>
+            <div class="img-edit-overlay">
+              <button class="img-edit-btn" onclick="event.stopPropagation();triggerUpload('jasogaeseo-img')">🖼 이미지 변경</button>
+              <button class="img-edit-btn" style="background:#e44;color:#fff;" onclick="event.stopPropagation();deleteProgramImg('jasogaeseo-img')">✕ 삭제</button>
+            </div>
+          </div>
+          <div class="pcard-body">
+            <p class="pcard-desc" id="jasogaeseoDesc" data-key="jasogaeseoDesc">생기부 활동을 자기소개서 문항에 맞게 재구성해 설득력 있는 스토리로 완성합니다.</p>
             <div class="pcard-more">자세히 보기 →</div>
           </div>
         </div>
@@ -863,19 +895,21 @@ let siteData={};
 const DEFAULTS={
   texts:{
     heroTag:'자기주도 학습관리 전문',
-    heroDesc:'노원구 담당학교 전문 학습관리 학원으로 상담 · 관리 · 개별지도 3가지 프로그램을 통해 학생 한 명 한 명의 성장을 함께 만들어갑니다.',
+    heroDesc:'노원구 담당학교 전문 진학입시 컨설팅 기관으로 생기부 관리 · 수시 · 정시 · 면접 · 자기소개서 5가지 프로그램을 통해 학생 한 명 한 명의 합격을 함께 만들어갑니다.',
     intro1:'20년 자기주도학습관리 노하우',
-    intro2:'상담-관리-개별지도 프로그램',
+    intro2:'생기부·수시·정시·면접·자소서 컨설팅',
     intro3:'노원구 담당 학교 관리',
     intro4:'1:1 학생 맞춤 개별 케어',
     aboutTitle:'에듀플렉스 진학입시센터 소개',
     aboutDesc:'노원구 담당학교 전문학원으로 학생 개개인에게 맞는 학습 전략을 제공합니다.',
     aboutLead:'성수고, 원묵고, 경동고, 노원고, 해성여고\n한국삼육고, 상계고, 서라벌고, 동화고, 청원여고, 염광고\n수락고, 상명고, 별가람고, 창문여고, 혜성여고, 동대부고\n노원구 담당학교 전문 학습관리 학원입니다.',
-    aboutBody:'에듀플렉스는 단순한 학원이 아닙니다. 상담(Coaching), 관리(Training), 개별지도(Tutoring) 세 가지 프로그램이 유기적으로 연결되어 학생 한 명 한 명의 학습 습관과 성적 향상을 함께 만들어갑니다.',
+    aboutBody:'에듀플렉스 진학입시센터는 단순한 학원이 아닙니다. 생기부 관리, 수시 컨설팅, 정시 컨설팅, 면접 컨설팅, 자기소개서 컨설팅 다섯 가지 프로그램이 유기적으로 연결되어 학생 한 명 한 명의 합격 전략을 함께 만들어갑니다.',
     aboutHours:'평일 13:00 ~ 22:00 / 토요일 11:00 ~ 19:00\n일요일 휴무 (*시험 3~4주 전 오픈) / 방학 중 10:00 ~ 22:00',
-    coachingDesc:'학습법과 시간관리, 공부에 필요한 다양한 요소를 집중적으로 배우고 이해하는 1:1 상담 시간입니다.',
-    trainingDesc:'텀 스케줄러, 포트폴리오, 주간시간표 등 관리 도구를 활용해 자기주도학습 습관을 체계적으로 훈련합니다.',
-    tutoringDesc:'튜터가 학생 개별 진도와 전략에 따라 1:3 순회지도하는 90분 수업. 5분 수업과 10분 자습의 황금비율.',
+    saengibuDesc:'세특·탐구보고서·수행평가·독서활동까지 학생부 전 영역을 진로와 연결해 체계적으로 관리합니다.',
+    susiDesc:'학생부, 내신, 비교과를 종합 분석해 최적의 수시 지원 대학·전형을 설계합니다.',
+    jeongsiDesc:'수능 성적과 대학별 반영비율을 분석해 합격 가능성이 높은 지원 전략을 제시합니다.',
+    interviewDesc:'지원 대학·전형에 맞춘 예상 질문 도출과 실전 모의면접으로 면접 자신감을 키웁니다.',
+    jasogaeseoDesc:'생기부 활동을 자기소개서 문항에 맞게 재구성해 설득력 있는 스토리로 완성합니다.',
   },
   dayflow:[
     {t:'등원카드 찍기',d:'정해진 등원시간에 등원하여 출결카드를 찍습니다. (학부모님 문자전송)'},
@@ -1125,7 +1159,7 @@ async function saveImgUrl(){
   try{
     if(currentUploadTarget.type==='program'){
       const key=currentUploadTarget.key;
-      const cardMap={'coaching-img':'coachingCard','training-img':'trainingCard','tutoring-img':'tutoringCard'};
+      const cardMap={'saengibu-img':'saengibuCard','susi-img':'susiCard','jeongsi-img':'jeongsiCard','interview-img':'interviewCard','jasogaeseo-img':'jasogaeseoCard'};
       const cardId=cardMap[key];
       if(cardId){const top=document.getElementById(cardId);if(top){top.style.backgroundImage=`url(${url})`;top.style.backgroundSize='cover';top.style.backgroundPosition='center';}}
       const imgs=siteData.programImages||{};imgs[key]=url;siteData.programImages=imgs;
@@ -1143,14 +1177,14 @@ async function saveImgUrl(){
 }
 async function deleteProgramImg(key){
   if(!confirm('이미지를 삭제할까요?'))return;
-  const cardMap={'coaching-img':'coachingCard','training-img':'trainingCard','tutoring-img':'tutoringCard'};
+  const cardMap={'saengibu-img':'saengibuCard','susi-img':'susiCard','jeongsi-img':'jeongsiCard','interview-img':'interviewCard','jasogaeseo-img':'jasogaeseoCard'};
   const cardId=cardMap[key];
   if(cardId){const el=document.getElementById(cardId);if(el){el.style.backgroundImage='';el.style.backgroundSize='';el.style.backgroundPosition='';}}
   const imgs=siteData.programImages||{};delete imgs[key];siteData.programImages=imgs;
   await db.ref('site/programImages/'+key).remove();showToast('✓ 이미지 삭제됨');
 }
 function applyProgramImages(imgs){
-  const cardMap={'coaching-img':'coachingCard','training-img':'trainingCard','tutoring-img':'tutoringCard'};
+  const cardMap={'saengibu-img':'saengibuCard','susi-img':'susiCard','jeongsi-img':'jeongsiCard','interview-img':'interviewCard','jasogaeseo-img':'jasogaeseoCard'};
   Object.keys(cardMap).forEach(key=>{if(imgs[key]){const el=document.getElementById(cardMap[key]);if(el){el.style.backgroundImage=`url(${imgs[key]})`;el.style.backgroundSize='cover';el.style.backgroundPosition='center';}}});
 }
 
@@ -1266,9 +1300,11 @@ async function saveAll(){
 
 /* MODAL */
 const MODALS={
-  coaching:{title:'상담 프로그램 (Coaching)',sub:'코칭 매니저 1:1 맞춤 상담',body:`<div class="minfo-box"><div class="minfo-title">📋 상담 내용</div><ul class="minfo-list"><li>코칭 매니저와 1:1 문자 상담으로 컨디션·이슈 체크</li><li>최적의 공부 마인드 형성</li><li>주 1~2회 심층 면담 (동기부여·공부 마인드·진로상담)</li><li>장기적 학습 방향성 설계</li></ul></div>`},
-  training:{title:'관리 프로그램 (Training)',sub:'체계적인 학습 계획 & 일일 관리',body:`<div class="minfo-box"><div class="minfo-title">📊 관리 내용</div><ul class="minfo-list"><li>텀 스케줄러 기반 일일 계획 기록</li><li>당일 학습 포인트 점검</li><li>교재·학습법·노트작성법 코칭</li><li>데일리체크로 하루 마무리 관리</li></ul></div>`},
-  tutoring:{title:'개별지도 프로그램 (Tutoring)',sub:'원하는 과목 1:1 맞춤 수업',body:`<div class="minfo-box"><div class="minfo-title">✏️ 수업 내용</div><ul class="minfo-list"><li>원하는 과목 1:1 튜터링</li><li>매니저가 직접 학습 계획 수립</li><li>교재별 학습 진도 관리</li><li>오답 관리 및 취약점 집중 보완</li></ul></div>`},
+  saengibu:{title:'생기부 관리 프로그램',sub:'학교생활기록부(생기부) 전략 컨설팅',body:`<div class="minfo-box"><div class="minfo-title">📋 컨설팅 내용</div><ul class="minfo-list"><li>진로·전공 적합성 분석 후 생기부 전략 설계</li><li>세부능력 및 특기사항(세특) 방향 코칭</li><li>탐구보고서·수행평가 주제 선정 및 첨삭</li><li>독서활동·자율/진로활동 기록 컨설팅</li></ul></div>`},
+  susi:{title:'수시 컨설팅',sub:'학생부종합·교과전형 지원전략',body:`<div class="minfo-box"><div class="minfo-title">🎯 컨설팅 내용</div><ul class="minfo-list"><li>학생부종합전형(학종)·교과전형 적합도 분석</li><li>대학별 전형 특성에 맞춘 지원 대학 리스트업</li><li>내신·비교과 균형을 고려한 지원 전략 수립</li><li>수시 원서 접수 시기별 최종 점검</li></ul></div>`},
+  jeongsi:{title:'정시 컨설팅',sub:'수능 성적 기반 지원전략',body:`<div class="minfo-box"><div class="minfo-title">📊 컨설팅 내용</div><ul class="minfo-list"><li>수능 성적·백분위 기반 지원 가능 대학 분석</li><li>대학별 반영비율·가산점 적용 시뮬레이션</li><li>군별(가/나/다) 지원 전략 및 조합 설계</li><li>최종 원서 접수 지원</li></ul></div>`},
+  interview:{title:'면접 컨설팅',sub:'생기부 기반 실전 면접 대비',body:`<div class="minfo-box"><div class="minfo-title">🗣 컨설팅 내용</div><ul class="minfo-list"><li>생기부 기반 예상 질문 리스트 작성</li><li>1:1 모의면접 및 실시간 피드백</li><li>답변 논리 구성 및 전달력 코칭</li><li>대학별 면접 기출 유형 분석</li></ul></div>`},
+  jasogaeseo:{title:'자기소개서 컨설팅',sub:'생기부 연계 자소서 작성 지도',body:`<div class="minfo-box"><div class="minfo-title">✍️ 컨설팅 내용</div><ul class="minfo-list"><li>문항별 소재 발굴 및 스토리라인 설계</li><li>초안 작성 코칭 및 다회차 첨삭</li><li>표절 검사 및 문장 다듬기</li><li>대학별 자소서 문항 분석 반영</li></ul></div>`},
 };
 function openModal(key){
   const d=MODALS[key];if(!d)return;
